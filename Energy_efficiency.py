@@ -686,7 +686,6 @@ joblib.dump(
 
 print("ANN model and preprocessor saved successfully!")
 
-pip install flask tensorflow pandas numpy scikit-learn joblib gunicorn
 
 python -c "import flask, tensorflow, sklearn, joblib; print('All libraries installed successfully')"
 

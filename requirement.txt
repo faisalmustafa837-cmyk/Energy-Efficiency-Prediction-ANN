@@ -1,7 +1,6 @@
-flask
+streamlit
 tensorflow
 pandas
 numpy
 scikit-learn
 joblib
-gunicorn

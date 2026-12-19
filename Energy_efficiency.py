@@ -691,7 +691,7 @@ print("ANN model and preprocessor saved successfully!")
 
 
 
-!pip install flask tensorflow pandas numpy scikit-learn joblib
+
 
 import flask
 import tensorflow
